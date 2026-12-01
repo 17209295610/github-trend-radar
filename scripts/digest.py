@@ -49,7 +49,9 @@ def read_profiles(path):
 
 def clock_text(value):
     dt = trending.timestamp(value)
-    return dt.astimezone(BEIJING).strftime("%Y-%m-%d %H:%M:%S 北京时间") if dt else "来源未提供"
+    # Windows Python 3.10 can encode strftime's format through the system
+    # locale; keep it ASCII and append the display label afterwards.
+    return dt.astimezone(BEIJING).strftime("%Y-%m-%d %H:%M:%S") + " 北京时间" if dt else "来源未提供"
 
 
 def collect(profile, source, timeout):

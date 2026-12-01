@@ -34,6 +34,24 @@ def smtp_env():
 
 
 class DigestTests(unittest.TestCase):
+    def test_beijing_clock_crosses_day_boundary_and_handles_missing_time(self):
+        self.assertEqual(digest.clock_text("2026-12-01T20:30:00+00:00"), "2026-12-02 04:30:00 北京时间")
+        self.assertEqual(digest.clock_text(None), "来源未提供")
+
+    def test_clock_works_with_ascii_only_locale_formatter(self):
+        # Reproduce Windows 3.10 strftime rejecting a localized format string,
+        # even when the process stdout itself is UTF-8.
+        class LocaleDate:
+            def astimezone(self, tz):
+                return self
+
+            def strftime(self, fmt):
+                fmt.encode("ascii")
+                return "2026-12-01 16:00:00"
+
+        with patch.object(trending, "timestamp", return_value=LocaleDate()):
+            self.assertEqual(digest.clock_text("fixture"), "2026-12-01 16:00:00 北京时间")
+
     def test_four_templates_are_disabled_and_distinct(self):
         self.assertEqual(len(PROFILES), 4)
         self.assertTrue(all(not p["enabled"] for p in PROFILES.values()))
