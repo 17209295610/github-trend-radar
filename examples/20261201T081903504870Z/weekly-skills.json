@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "period": "weekly",
+  "processed_at": "2026-12-01T08:18:58+00:00",
+  "source": {
+    "kind": "github",
+    "url": "https://github.com/trending?since=weekly",
+    "transport": "network",
+    "retrieved_at": "2026-12-01T08:19:03+00:00",
+    "source_updated_at": null
+  },
+  "source_count": 15,
+  "attempts": [],
+  "warnings": [
+    "Source update time is unknown; freshness of the underlying ranking cannot be confirmed."
+  ],
+  "projects": [
+    {
+      "rank": 2,
+      "repository": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars_total": 15002,
+      "stars_total_source": "github-trending",
+      "stars_total_checked_at": null,
+      "stars_in_period": 2555
+    },
+    {
+      "rank": 6,
+      "repository": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "stars_total": 78480,
+      "stars_total_source": "github-trending",
+      "stars_total_checked_at": null,
+      "stars_in_period": 4887
+    },
+    {
+      "rank": 8,
+      "repository": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "language": "Python",
+      "stars_total": 9277,
+      "stars_total_source": "github-trending",
+      "stars_total_checked_at": null,
+      "stars_in_period": 1300
+    },
+    {
+      "rank": 13,
+      "repository": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "language": "Shell",
+      "stars_total": 55439,
+      "stars_total_source": "github-trending",
+      "stars_total_checked_at": null,
+      "stars_in_period": 1722
+    },
+    {
+      "rank": 15,
+      "repository": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "stars_total": 13164,
+      "stars_total_source": "github-trending",
+      "stars_total_checked_at": null,
+      "stars_in_period": 2904
+    }
+  ],
+  "matched_count": 5,
+  "summary_mode": "source"
+}

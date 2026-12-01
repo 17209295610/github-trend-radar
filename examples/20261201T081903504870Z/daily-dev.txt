@@ -1,0 +1,38 @@
+[GitHub 热榜] 每日开发速览 · 2026-12-01
+
+从 GitHub 日榜里筛选网页、全栈和开发工具，保留原榜顺序。
+
+窗口：日榜（平台窗口，不等于自然周期）
+榜单来源：GitHub 官方页面
+来源地址：https://github.com/trending?since=daily
+来源更新时间：来源未提供
+抓取时间：2026-12-01 16:18:58 北京时间
+本次整理：2026-12-01 16:18:58 北京时间
+展示 4 个 / 输入 16 个；不代表 GitHub 全站排名。
+筛选仅匹配仓库名称和简介；原榜顺序保留，不按新增 Star 重排。
+使用原仓库简介；本次未调用模型，英文简介保留原文。
+
+firecrawl/firecrawl
+原榜 #6 · 累计 Star 214,001 · 窗口新增 794
+Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+https://github.com/firecrawl/firecrawl
+
+mvanhorn/last30days-skill
+原榜 #10 · 累计 Star 78,480 · 窗口新增 763
+AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+https://github.com/mvanhorn/last30days-skill
+
+google-labs-code/stitch-skills
+原榜 #11 · 累计 Star 15,002 · 窗口新增 571
+A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+https://github.com/google-labs-code/stitch-skills
+
+mjmirza/app-store-compliance
+原榜 #12 · 累计 Star 9,930 · 窗口新增 538
+Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
+https://github.com/mjmirza/app-store-compliance
+
+阅读建议：挑一个能解决手头问题的工具，先试官方最小示例。
+
+数据说明：
+- Source update time is unknown; freshness of the underlying ranking cannot be confirmed.

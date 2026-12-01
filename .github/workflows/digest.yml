@@ -1,0 +1,79 @@
+name: GitHub Trend Digest
+
+on:
+  schedule:
+    - cron: '17 0 * * *'   # 每天 08:17 北京时间
+    - cron: '37 0 * * 1'   # 每周一 08:37 北京时间
+    - cron: '37 10 * * 5'  # 每周五 18:37 北京时间
+    - cron: '37 2 * * 6'   # 每周六 10:37 北京时间
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: '选择模板'
+        type: choice
+        default: weekly-skills
+        options: [daily-dev, weekly-skills, weekly-security, weekly-video, all]
+      send:
+        description: '实际发信（默认仅预览）'
+        type: boolean
+        default: false
+      ai:
+        description: '调用模型生成中文摘要（可能收费，默认关闭）'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: trend-digest-${{ github.event.schedule || inputs.profile || 'manual' }}
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Collect, preview and optionally send
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_CRON: ${{ github.event.schedule }}
+          DIGEST_PROFILE: ${{ inputs.profile || 'weekly-skills' }}
+          SEND_REQUESTED: ${{ inputs.send }}
+          AI_REQUESTED: ${{ inputs.ai }}
+          AI_ENABLED: ${{ vars.AI_ENABLED }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_MODE: ${{ secrets.SMTP_MODE }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        shell: bash
+        run: |
+          args=(--profile "$DIGEST_PROFILE" --output-dir reports)
+          if [[ "$EVENT_NAME" == "schedule" ]]; then
+            args+=(--scheduled-cron "$EVENT_CRON" --send)
+            if [[ "$AI_ENABLED" == "true" ]]; then args+=(--ai); fi
+          else
+            if [[ "$SEND_REQUESTED" == "true" ]]; then args+=(--send); fi
+            if [[ "$AI_REQUESTED" == "true" ]]; then args+=(--ai); fi
+          fi
+          python scripts/digest.py "${args[@]}"
+      - name: Upload public-source previews
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: trend-digest-${{ github.run_id }}-${{ github.run_attempt }}
+          path: reports/
+          if-no-files-found: ignore
+          retention-days: 7

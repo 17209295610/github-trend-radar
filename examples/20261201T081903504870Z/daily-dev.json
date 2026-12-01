@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "period": "daily",
+  "processed_at": "2026-12-01T08:18:54+00:00",
+  "source": {
+    "kind": "github",
+    "url": "https://github.com/trending?since=daily",
+    "transport": "network",
+    "retrieved_at": "2026-12-01T08:18:58+00:00",
+    "source_updated_at": null
+  },
+  "source_count": 16,
+  "attempts": [],
+  "warnings": [
+    "Source update time is unknown; freshness of the underlying ranking cannot be confirmed."
+  ],
+  "projects": [
+    {
+      "rank": 6,
+      "repository": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars_total": 214001,
+      "stars_total_source": "github-trending",
+      "stars_total_checked_at": null,
+      "stars_in_period": 794
+    },
+    {
+      "rank": 10,
+      "repository": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "stars_total": 78480,
+      "stars_total_source": "github-trending",
+      "stars_total_checked_at": null,
+      "stars_in_period": 763
+    },
+    {
+      "rank": 11,
+      "repository": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars_total": 15002,
+      "stars_total_source": "github-trending",
+      "stars_total_checked_at": null,
+      "stars_in_period": 571
+    },
+    {
+      "rank": 12,
+      "repository": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "stars_total": 9930,
+      "stars_total_source": "github-trending",
+      "stars_total_checked_at": null,
+      "stars_in_period": 538
+    }
+  ],
+  "matched_count": 4,
+  "summary_mode": "source"
+}

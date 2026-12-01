@@ -1,0 +1,23 @@
+[GitHub 热榜] 每周视频工具 · 2026-12-01
+
+从 GitHub 周榜中筛选动画、视频、字幕、音频和渲染工具。
+
+窗口：周榜（平台窗口，不等于自然周期）
+榜单来源：GitHub 官方页面
+来源地址：https://github.com/trending?since=weekly
+来源更新时间：来源未提供
+抓取时间：2026-12-01 16:19:03 北京时间
+本次整理：2026-12-01 16:19:03 北京时间
+展示 1 个 / 输入 15 个；不代表 GitHub 全站排名。
+筛选仅匹配仓库名称和简介；原榜顺序保留，不按新增 Star 重排。
+使用原仓库简介；本次未调用模型，英文简介保留原文。
+
+kajisho5/ffmpeg-skill
+原榜 #15 · 累计 Star 13,164 · 窗口新增 2,904
+Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+https://github.com/kajisho5/ffmpeg-skill
+
+阅读建议：先用一小段素材检验画面、字幕和音频效果，再决定是否加入日常流程。
+
+数据说明：
+- Source update time is unknown; freshness of the underlying ranking cannot be confirmed.

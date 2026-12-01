@@ -1,0 +1,50 @@
+{
+  "daily-dev": {
+    "title": "每日开发速览",
+    "intro": "从 GitHub 日榜里筛选网页、全栈和开发工具，保留原榜顺序。",
+    "period": "daily",
+    "keywords": ["frontend", "web", "react", "next.js", "database", "developer", "coding", "code review", "api", "全栈", "开发"],
+    "skills_only": false,
+    "limit": 10,
+    "enabled": false,
+    "cron_utc": "17 0 * * *",
+    "schedule_label": "每天 08:17（北京时间）",
+    "reading_tip": "挑一个能解决手头问题的工具，先试官方最小示例。"
+  },
+  "weekly-skills": {
+    "title": "每周 Skills 精选",
+    "intro": "从 GitHub 周榜中找名称或简介明确提到 Skill 的候选，兼容性需进一步核对。",
+    "period": "weekly",
+    "keywords": [],
+    "skills_only": true,
+    "limit": 10,
+    "enabled": false,
+    "cron_utc": "37 0 * * 1",
+    "schedule_label": "每周一 08:37（北京时间）",
+    "reading_tip": "查看 SKILL.md、依赖及 Codex 支持方式；候选不等于已经验证可用。"
+  },
+  "weekly-security": {
+    "title": "每周安全研究",
+    "intro": "从 GitHub 周榜中筛选代码审计、漏洞研究和安全开发工具。",
+    "period": "weekly",
+    "keywords": ["security", "vulnerability", "pentest", "bug bounty", "audit", "code review", "安全", "漏洞"],
+    "skills_only": false,
+    "limit": 10,
+    "enabled": false,
+    "cron_utc": "37 10 * * 5",
+    "schedule_label": "每周五 18:37（北京时间）",
+    "reading_tip": "优先读支持范围和验证方法，用本地代码、靶场或已授权目标试用。"
+  },
+  "weekly-video": {
+    "title": "每周视频工具",
+    "intro": "从 GitHub 周榜中筛选动画、视频、字幕、音频和渲染工具。",
+    "period": "weekly",
+    "keywords": ["video", "animation", "ffmpeg", "remotion", "motion graphics", "subtitle", "audio", "视频", "动画"],
+    "skills_only": false,
+    "limit": 10,
+    "enabled": false,
+    "cron_utc": "37 2 * * 6",
+    "schedule_label": "每周六 10:37（北京时间）",
+    "reading_tip": "先用一小段素材检验画面、字幕和音频效果，再决定是否加入日常流程。"
+  }
+}

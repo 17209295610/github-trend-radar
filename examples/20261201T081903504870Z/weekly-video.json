@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "period": "weekly",
+  "processed_at": "2026-12-01T08:18:58+00:00",
+  "source": {
+    "kind": "github",
+    "url": "https://github.com/trending?since=weekly",
+    "transport": "network",
+    "retrieved_at": "2026-12-01T08:19:03+00:00",
+    "source_updated_at": null
+  },
+  "source_count": 15,
+  "attempts": [],
+  "warnings": [
+    "Source update time is unknown; freshness of the underlying ranking cannot be confirmed."
+  ],
+  "projects": [
+    {
+      "rank": 15,
+      "repository": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "stars_total": 13164,
+      "stars_total_source": "github-trending",
+      "stars_total_checked_at": null,
+      "stars_in_period": 2904
+    }
+  ],
+  "matched_count": 1,
+  "summary_mode": "source"
+}

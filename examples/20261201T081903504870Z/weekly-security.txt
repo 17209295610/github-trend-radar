@@ -1,0 +1,23 @@
+[GitHub 热榜] 每周安全研究 · 2026-12-01
+
+从 GitHub 周榜中筛选代码审计、漏洞研究和安全开发工具。
+
+窗口：周榜（平台窗口，不等于自然周期）
+榜单来源：GitHub 官方页面
+来源地址：https://github.com/trending?since=weekly
+来源更新时间：来源未提供
+抓取时间：2026-12-01 16:19:03 北京时间
+本次整理：2026-12-01 16:19:03 北京时间
+展示 1 个 / 输入 15 个；不代表 GitHub 全站排名。
+筛选仅匹配仓库名称和简介；原榜顺序保留，不按新增 Star 重排。
+使用原仓库简介；本次未调用模型，英文简介保留原文。
+
+alibaba/open-code-review
+原榜 #5 · 累计 Star 57,576 · 窗口新增 1,889
+Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+https://github.com/alibaba/open-code-review
+
+阅读建议：优先读支持范围和验证方法，用本地代码、靶场或已授权目标试用。
+
+数据说明：
+- Source update time is unknown; freshness of the underlying ranking cannot be confirmed.
